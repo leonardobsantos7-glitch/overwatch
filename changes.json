@@ -1,9 +1,9 @@
 {
   "source": "Blizzard official Overwatch patch notes",
-  "generated_at": "2026-12-08",
-  "total_records": 1811,
-  "total_overwatch_records": 1605,
-  "total_stadium_records": 206,
+  "generated_at": "2026-12-09",
+  "total_records": 1816,
+  "total_overwatch_records": 1606,
+  "total_stadium_records": 210,
   "records": [
     {
       "hero": "Bastion",
@@ -24755,6 +24755,61 @@
       "patch_title": "Notas de atualização de Overwatch – 7 de setembro de 2021",
       "source": "https://overwatch.blizzard.com/pt-br/news/patch-notes/live/2021/09/",
       "raw_text": "Corrigimos o problema que fazia a câmera aparecer em um lugar impossível ao usar o teletransportador\nJogos Personalizados\nA caixa de texto de Descrição não converte mais caracteres de quebra de linha em espaços\nTopo da publicação\nNotas de atualização de Out.\nOut.\nNotas de atualização de Ago.\nAgo.\nNotas de atualização em vigor\nEstas notas de atualização apresentam as alterações gerais feitas na versão final de Overwatch. As mudanças de balanceamento mencionadas afetam Jogo Rápido, Jogo Competitivo, Arcade e Jogos Personalizados.\nFórum de Discussão Geral\nFórum de Relatório de Bugs\nFórum de Suporte Técnico",
+      "value_changes": [],
+      "category": "hero_update"
+    },
+    {
+      "hero": "Cassidy",
+      "hero_id": "cassidy",
+      "mode": "Overwatch",
+      "date": "8 de dezembro de 2026",
+      "patch_title": "Notas de atualização de Overwatch – 8 de dezembro de 2026",
+      "source": "https://overwatch.blizzard.com/pt-br/news/patch-notes/live/2026/12/",
+      "raw_text": "Corrigimos um erro no qual a interface da caveira do Tiro Certeiro não considerava o efeito de Enfraquecimento do Ciberespaço da Sombra ao calcular se um tiro eliminaria um alvo.\nTopo da publicação",
+      "value_changes": [],
+      "category": "hero_update"
+    },
+    {
+      "hero": "D.Va",
+      "hero_id": "d.va",
+      "mode": "Stadium",
+      "date": "8 de dezembro de 2026",
+      "patch_title": "Notas de atualização de Overwatch – 8 de dezembro de 2026",
+      "source": "https://overwatch.blizzard.com/pt-br/news/patch-notes/live/2026/12/",
+      "raw_text": "Ignição Forçada – Poder\nDano de queimadura reduzido para 30 (era 40).\nA Mãe Tanka – Poder\nEscala de autocura reduzida para 10% (era 15%).",
+      "value_changes": [],
+      "category": "hero_update"
+    },
+    {
+      "hero": "Freja",
+      "hero_id": "freja",
+      "mode": "Stadium",
+      "date": "8 de dezembro de 2026",
+      "patch_title": "Notas de atualização de Overwatch – 8 de dezembro de 2026",
+      "source": "https://overwatch.blizzard.com/pt-br/news/patch-notes/live/2026/12/",
+      "raw_text": "Dano base de Preparar e Apontar reduzido para 70 (era 75).\nArmadilha Surpresa – Poder\nEficácia reduzida para ser 50% mais fraca (era 40% mais fraca).",
+      "value_changes": [],
+      "category": "hero_update"
+    },
+    {
+      "hero": "Sojourn",
+      "hero_id": "sojourn",
+      "mode": "Stadium",
+      "date": "8 de dezembro de 2026",
+      "patch_title": "Notas de atualização de Overwatch – 8 de dezembro de 2026",
+      "source": "https://overwatch.blizzard.com/pt-br/news/patch-notes/live/2026/12/",
+      "raw_text": "Abalo Secundário – Poder\nDano aumentado para 60% do dano de Tiro Carregado (era 50%).\nChute Perfurante – Poder\nDano aumentado para 85 (era 75).\nCorreção de problemas",
+      "value_changes": [],
+      "category": "hero_update"
+    },
+    {
+      "hero": "Winston",
+      "hero_id": "winston",
+      "mode": "Stadium",
+      "date": "8 de dezembro de 2026",
+      "patch_title": "Notas de atualização de Overwatch – 8 de dezembro de 2026",
+      "source": "https://overwatch.blizzard.com/pt-br/news/patch-notes/live/2026/12/",
+      "raw_text": "Protetor Elétrico – Poder\nCura reduzida para 20 (era 30).\nLançadores Lucheng – Poder\nDano aumentado para 100% (era 75%).",
       "value_changes": [],
       "category": "hero_update"
     },
